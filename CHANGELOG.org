@@ -40,6 +40,10 @@ the way but not yet in a release.
 
 * Unreleased
 
+** Improved
+- Past days on the Week board show their done tasks open. To fold them
+  again, turn off *Unfold Done on past days* in Settings › Appearance.
+
 * 2.6.1 - 2026-12-01
 
 ** Fixed
