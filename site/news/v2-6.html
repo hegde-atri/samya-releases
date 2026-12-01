@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samaya 2.6 · Sync, on my own computers first</title>
+<meta name="description" content="Sync between computers is in. It's end-to-end encrypted, and I'm testing it privately on my own server, so it's off for everyone else for now. Also a details pane you can resize. No breaking changes.">
+<meta property="og:title" content="Samaya 2.6 · Sync, on my own computers first">
+<meta property="og:description" content="End-to-end encrypted sync between your own computers, in private testing on my own server. Also a details pane you can resize. No breaking changes.">
+<meta property="og:image" content="https://samaya.hegdeatri.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://samaya.hegdeatri.com/news/v2-6">
+<link rel="icon" href="/icon-light.png">
+<link rel="icon" href="/icon-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="/fonts/FiraSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="brand" href="/"><img class="i-light" src="/icon-light.png" alt=""><img class="i-dark" src="/icon-dark.png" alt="">Samaya</a>
+  <nav><a href="/news/v2-6" aria-current="page">What's new</a><a href="/docs/welcome">Docs</a><a class="button" href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases/latest">Download</a></nav>
+</div></header>
+
+<div class="releases">
+<main class="news">
+  <header class="intro">
+    <span class="eyebrow">v2.6.0 · 1 December 2026</span>
+    <h1>Sync, on my own computers first</h1>
+    <p>I've been wanting to have Samaya on two devices (computer &amp; phone) for a while now, and this is the first step. So I built sync into Samaya. It's in this release, but I'm only testing it on my own server for now. It's off for everyone else, and there's no public server yet.</p>
+    <div class="actions">
+      <a class="button" href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases/latest">Download</a>
+      <a class="button quiet" href="https://git.hegdeatri.com/hegdeatri/samaya-releases/src/branch/main/CHANGELOG.org">Changelog</a>
+    </div>
+  </header>
+
+  <aside class="safe" aria-labelledby="safe">
+    <h2 id="safe">No breaking changes</h2>
+    <ul>
+      <li><b>Org files</b> and their format haven't changed. With sync off, Samaya doesn't add anything to them for it.</li>
+      <li><b>Settings</b> you've saved stay as they are. The details pane opens where it did before until you change it.</li>
+    </ul>
+    <p>You'll get the update in <b>Settings › Update</b>, or you can just run the installer again.</p>
+  </aside>
+
+  <nav class="jump" aria-label="Sync, on my own computers first"><a href="#sync">Sync</a><a href="#files">Attached files</a><a href="#pane">Details pane</a><a href="#also">Also</a></nav>
+
+  <section id="sync">
+    <h2>Sync</h2>
+    <p>Each computer still keeps its own Org files, so everything works offline like it always did. When sync is on, Samaya works out what you changed, locks it up on your computer and sends it to a server. Your other computers pick it up and write it into their own files. Edits you make in Emacs go the same way.</p>
+    <p>It's end-to-end encrypted. The server stores your changes and keeps them in order, but it can't read them. It can't see your task titles, your notes or your attached files. What it can see is your account, which devices connect and when, and roughly how much they send.</p>
+    <p>Right now the only server is mine, on my own network, and sign-up is closed. Sync stays off unless <code>sync.toml</code> names a server, so for you nothing changes in this release. I'm not putting a date on a public server. I want to trial it with just myself for now, and I want someone outside to look at the encryption before anyone else trusts it with their tasks.</p>
+  </section>
+
+  <section id="files">
+    <h2>Attached files</h2>
+    <p>The hard part turned out to be attached files. Notes can be merged line by line, but a picture or a PDF can't. At first, if two computers changed the same file before seeing each other's change, the later one just won and the other one was gone everywhere. I kept finding new ways a file could get lost, so I reworked how they sync.</p>
+    <p>Now both are kept. The newer one keeps the name, and the other sits next to it under a second name that ends in eight letters, like <code>shot-qmvtkzra.png</code>. The task's notes get a line saying which computer it came from and when, with a link to it, so you can look at both and keep what you want. If one computer deletes a file while another edits it, the edited one comes back, because whoever deleted it never saw that version.</p>
+  </section>
+
+  <section id="pane">
+    <h2>Details pane</h2>
+    <p>The task details pane next to Today, Week and your channels was always the same width. Now you can drag its left edge to make it wider or narrower, and it remembers. If you'd rather have it as a popup, open the More menu in the task and choose Open as popup. Open in sidebar puts it back. That option only shows when the window is wide enough for the sidebar.</p>
+  </section>
+
+  <section id="also">
+    <h2>Also in 2.6</h2>
+    <ul>
+      <li>Adding a date, a deadline or a property to the last task in a file that doesn't end with a newline used to put it in the wrong place. It goes where it should now.</li>
+      <li>A property with no value, like <code>:EMPTY:</code>, no longer makes a task lose its estimate, and editing that task doesn't add a second drawer.</li>
+      <li>Reopening a task you'd completed more than once puts back the keyword it had. New history lines go at the top of the drawer, like Emacs does it.</li>
+      <li>Files with Windows line endings keep them when Samaya adds an <code>:ID:</code> or a property drawer.</li>
+      <li>Links to attached files are read the way Org reads them. A link with a description shows up in the task's attachments, and one inside a comment doesn't.</li>
+    </ul>
+  </section>
+
+  <section class="next">
+    <h2>Get it</h2>
+    <p>Everything else that changed is in the <a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/src/branch/main/CHANGELOG.org">changelog</a>, and you can download it from <a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases/latest">samaya-releases</a>. If you missed the Time view in Analytics, that was <a href="/news/v2-5">Samaya 2.5</a>.</p>
+  </section>
+</main>
+<nav class="toc" aria-label="Releases"><b>Releases</b><a href="/news/v2-6" aria-current="page">Samaya 2.6 · Sync, on my own computers first</a><a href="/news/v2-5">Samaya 2.5 · Where the hours went</a><a href="/news/v2-4">Samaya 2.4 · Settings with pictures</a><a href="/news/v2-3">Samaya 2.3 · Keyboard first</a><a href="/news/v2-2">Samaya 2.2 · First run</a><a href="/news/v2-1">Samaya 2.1 · Rituals</a><a href="/news/v2">Samaya 2 · What's new</a></nav>
+</div>
+
+<footer class="bar">
+  <span>© Atri Hegde · Samaya v2.6.0</span>
+  <nav><a href="/docs/welcome">Docs</a><a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases">Releases</a><a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/src/branch/main/CHANGELOG.org">Changelog</a><a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/issues">Report an issue</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>
