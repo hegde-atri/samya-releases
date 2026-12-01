@@ -40,6 +40,12 @@ the way but not yet in a release.
 
 * Unreleased
 
+* 2.6.1 - 2026-12-01
+
+** Fixed
+- The Week board widens its columns to fill the window, so the next days show
+  instead of a blank gap where a day didn't quite fit.
+
 * 2.6.0 - 2026-12-01
 Samaya 2.6 adds sync between your own computers, in private testing: it is
 off unless you point it at a server, and there is no public server yet.
