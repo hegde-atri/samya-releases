@@ -40,6 +40,37 @@ the way but not yet in a release.
 
 * Unreleased
 
+* 2.6.0 - 2026-12-01
+Samaya 2.6 adds sync between your own computers, in private testing: it is
+off unless you point it at a server, and there is no public server yet.
+*No breaking changes:* Org files and their format are untouched.
+[[https://samaya.hegdeatri.com/news/v2-6][What's new in Samaya 2.6]].
+
+** New
+- *Device sync, in private testing.* Samaya can keep one Org folder on
+  several computers through a server that stores only sealed changes it
+  cannot read. It is off unless =sync.toml= names a server, and there is no
+  public server yet. When two computers change the same attached file, both
+  copies are kept, and the task's notes link the second one.
+- Drag the left edge of the task details pane to make it wider or narrower.
+  Its *More* menu can open it as a popup instead, or back in the sidebar.
+
+** Fixed
+- Setting a date, a deadline or a property on the last task of a file that
+  does not end in a newline no longer writes it above the task or onto the
+  task's own line.
+- A task whose property drawer holds a property with no value, such as
+  =:EMPTY:=, keeps its estimate and other properties, and editing it no
+  longer adds a second drawer.
+- Reopening a task that was completed more than once puts back the keyword
+  it had before. New history lines go first in the drawer, as Emacs writes
+  them.
+- Files with Windows line endings keep them when Samaya adds an =:ID:= or a
+  property drawer.
+- Links to attached files are read as Org reads them: a link with a
+  description shows in the task's attachments and can be removed there, and
+  a link in a comment or a verbatim block no longer counts.
+
 * 2.5.0 - 2026-11-27
 Samaya 2.5 adds a Time view to Analytics: where your hours went, between
 focus, meetings and the rest of your calendar. *No breaking changes:* Org
