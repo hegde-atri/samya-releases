@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samaya 2.7 · Rename tasks in Focus, and a tidier calendar</title>
+<meta name="description" content="You can rename a task right from Focus now, short focus sessions back to back look like a calendar again, and past days on the Week board show what you got done. No breaking changes.">
+<meta property="og:title" content="Samaya 2.7 · Rename tasks in Focus, and a tidier calendar">
+<meta property="og:description" content="Rename a task right from Focus, short focus sessions that look like a calendar again, and past days on the Week board that show what you got done. No breaking changes.">
+<meta property="og:image" content="https://samaya.hegdeatri.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://samaya.hegdeatri.com/news/v2-7">
+<link rel="icon" href="/icon-light.png">
+<link rel="icon" href="/icon-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="/fonts/FiraSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="brand" href="/"><img class="i-light" src="/icon-light.png" alt=""><img class="i-dark" src="/icon-dark.png" alt="">Samaya</a>
+  <nav><a href="/news/v2-7" aria-current="page">What's new</a><a href="/docs/welcome">Docs</a><a class="button" href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases/latest">Download</a></nav>
+</div></header>
+
+<div class="releases">
+<main class="news">
+  <header class="intro">
+    <span class="eyebrow">v2.7.0 · 2 December 2026</span>
+    <h1>Rename tasks in Focus, and a tidier calendar</h1>
+    <p>This one is a few things that bugged me while using Samaya day to day. I couldn't fix a task's title without leaving Focus, the calendar looked pretty ugly when I logged a few short focus sessions back to back, and past days on the Week board hid what I'd actually done.</p>
+    <div class="actions">
+      <a class="button" href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases/latest">Download</a>
+      <a class="button quiet" href="https://git.hegdeatri.com/hegdeatri/samaya-releases/src/branch/main/CHANGELOG.org">Changelog</a>
+    </div>
+  </header>
+
+  <aside class="safe" aria-labelledby="safe">
+    <h2 id="safe">No breaking changes</h2>
+    <ul>
+      <li><b>Org files</b> and their format haven't changed. A rename in Focus writes the new title, just like renaming anywhere else.</li>
+      <li><b>Settings</b> you've saved stay as they are. There's one new switch, and it's on to start with, so past days show their done tasks. Turn it off if you liked them folded.</li>
+    </ul>
+    <p>You'll get the update in <b>Settings › Update</b>, or you can just run the installer again.</p>
+  </aside>
+
+  <nav class="jump" aria-label="Rename tasks in Focus, and a tidier calendar"><a href="#focus">Rename in Focus</a><a href="#calendar">Calendar</a><a href="#board">Week board</a><a href="#also">Also</a></nav>
+
+  <section id="focus">
+    <h2>Rename in Focus</h2>
+    <p>I'd often start focusing on something and only then realise the title was wrong or too vague. Fixing it meant leaving Focus, so I usually just didn't. Now you can click the title in Focus, or press ↵, and type a new one. Press ↵ again to save it, or Esc to leave it as it was. It works while the clock is running too, and if you start, pause or move on to something else instead, it saves what you typed first.</p>
+    <p>If the task is an Azure DevOps work item, the new title goes back to Azure DevOps too, the same as when you rename it in the task details.</p>
+  </section>
+
+  <section id="calendar">
+    <h2>Calendar</h2>
+    <p>If you logged two or three short focus sessions one after another at odd times, the calendar got messy. They were squashed into one cramped line with the titles cut off, the hatching that shows logged time disappeared, and a session that ran a minute into the next one got pushed out into a lane of its own.</p>
+    <p>Now sessions that follow each other show up as one tile. Each session still fills its own minutes, so you can see where one ends and the next begins. The tile lists the titles in order, with a <b>+2</b> or so for any that don't fit, which you can click to see them all. Hover over any part to see that session's title and times. Sessions that are a minute apart count as back to back now.</p>
+    <p>Something that starts well into another block now sits over the end of it, a little indented, like most calendars do it. Before, both got squeezed to half width, so neither one was readable.</p>
+  </section>
+
+  <section id="board">
+    <h2>Week board</h2>
+    <p>On the Week board, past days used to fold their done tasks away under <b>Done</b>. But when I look back at a day I want to see what I got done, so now they're open. If you'd rather have them folded, turn off <b>Unfold Done on past days</b> in Settings › Appearance. Clicking <b>Done</b> on a day still folds or opens just that day.</p>
+  </section>
+
+  <section id="also">
+    <h2>Also in 2.7</h2>
+    <ul>
+      <li>Since 2.6.1, the Week board fills its width. It used to show only the days that fit at a fixed width and leave a blank gap where the next day nearly fit, so I'd lose Sunday for the sake of a few pixels. The columns widen to fill the space instead, and you see more of the week.</li>
+      <li>In narrow calendar columns, a task block drops its check circle so the title gets the room.</li>
+    </ul>
+  </section>
+
+  <section class="next">
+    <h2>Get it</h2>
+    <p>Everything else that changed is in the <a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/src/branch/main/CHANGELOG.org">changelog</a>, and you can download it from <a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases/latest">samaya-releases</a>. If you missed sync, that was <a href="/news/v2-6">Samaya 2.6</a>.</p>
+  </section>
+</main>
+<nav class="toc" aria-label="Releases"><b>Releases</b><a href="/news/v2-7" aria-current="page">Samaya 2.7 · Rename tasks in Focus, and a tidier calendar</a><a href="/news/v2-6">Samaya 2.6 · Sync, now in private testing</a><a href="/news/v2-5">Samaya 2.5 · Where the hours went</a><a href="/news/v2-4">Samaya 2.4 · Settings with pictures</a><a href="/news/v2-3">Samaya 2.3 · Keyboard first</a><a href="/news/v2-2">Samaya 2.2 · First run</a><a href="/news/v2-1">Samaya 2.1 · Rituals</a><a href="/news/v2">Samaya 2 · What's new</a></nav>
+</div>
+
+<footer class="bar">
+  <span>© Atri Hegde · Samaya v2.7.0</span>
+  <nav><a href="/docs/welcome">Docs</a><a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases">Releases</a><a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/src/branch/main/CHANGELOG.org">Changelog</a><a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/issues">Report an issue</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>
