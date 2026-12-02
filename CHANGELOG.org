@@ -45,6 +45,10 @@ the way but not yet in a release.
   then ↵ to save or Esc to leave it as it was.
 
 ** Improved
+- Short bookings back to back on the calendar, such as a few focus sessions
+  in a row, now draw as one tile that names them, instead of a cramped row
+  and a stray lane. One that starts well into another lies over its end
+  rather than squeezing both to half width.
 - Past days on the Week board show their done tasks open. To fold them
   again, turn off *Unfold Done on past days* in Settings › Appearance.
 
