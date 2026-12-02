@@ -40,6 +40,10 @@ the way but not yet in a release.
 
 * Unreleased
 
+** New
+- Rename a task from Focus, mid-session or not: click its title or press ↵,
+  then ↵ to save or Esc to leave it as it was.
+
 ** Improved
 - Past days on the Week board show their done tasks open. To fold them
   again, turn off *Unfold Done on past days* in Settings › Appearance.
