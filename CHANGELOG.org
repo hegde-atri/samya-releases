@@ -40,6 +40,8 @@ the way but not yet in a release.
 
 * Unreleased
 
+* 2.7.0 - 2026-12-02
+
 ** New
 - Rename a task from Focus, mid-session or not: click its title or press ↵,
   then ↵ to save or Esc to leave it as it was.
