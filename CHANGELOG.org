@@ -40,6 +40,12 @@ the way but not yet in a release.
 
 * Unreleased
 
+* 2.7.1 - 2026-12-03
+
+** Fixed
+- When your keyring stops responding for a moment, calendar accounts now wait
+  and retry instead of showing as signed out and asking you to reconnect.
+
 * 2.7.0 - 2026-12-02
 
 ** New
