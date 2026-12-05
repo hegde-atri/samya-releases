@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samaya 2.8 · Azure DevOps keeps up with you</title>
+<meta name="description" content="Ticking off a work item can move it to Done in Azure DevOps, starting focus moves it to In Progress, and imported tasks finally get the right hours. No breaking changes.">
+<meta property="og:title" content="Samaya 2.8 · Azure DevOps keeps up with you">
+<meta property="og:description" content="Ticking off a work item can move it to Done in Azure DevOps, starting focus moves it to In Progress, and imported tasks get the right hours. No breaking changes.">
+<meta property="og:image" content="https://samaya.hegdeatri.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://samaya.hegdeatri.com/news/v2-8">
+<link rel="icon" href="/icon-light.png">
+<link rel="icon" href="/icon-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="/fonts/FiraSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="brand" href="/"><img class="i-light" src="/icon-light.png" alt=""><img class="i-dark" src="/icon-dark.png" alt="">Samaya</a>
+  <nav><a href="/news/v2-8" aria-current="page">What's new</a><a href="/docs/welcome">Docs</a><a class="button" href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases/latest">Download</a></nav>
+</div></header>
+
+<div class="releases">
+<main class="news">
+  <header class="intro">
+    <span class="eyebrow">v2.8.0 · 5 December 2026</span>
+    <h1>Azure DevOps keeps up with you</h1>
+    <p>I plan most of my work days from Azure DevOps tasks, and I kept doing everything twice. I'd tick a task off in Samaya, then open the board to drag it to Done. I'd start focusing on something that still sat in To Do. And every task I imported came in at 30 minutes, whatever the hours on it said. This release fixes all three.</p>
+    <div class="actions">
+      <a class="button" href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases/latest">Download</a>
+      <a class="button quiet" href="https://git.hegdeatri.com/hegdeatri/samaya-releases/src/branch/main/CHANGELOG.org">Changelog</a>
+    </div>
+  </header>
+
+  <aside class="safe" aria-labelledby="safe">
+    <h2 id="safe">No breaking changes</h2>
+    <ul>
+      <li><b>Org files</b> and their format haven't changed. Imported tasks just get a better estimate and, if you choose one, a channel other than the Inbox.</li>
+      <li><b>Settings</b> you've saved stay as they are. There are a few new ones. One heads-up: moving a work item to In Progress when you start focus is on to start with, so Samaya will change your board for you. Turn it off in Settings › Azure DevOps if you'd rather it didn't.</li>
+    </ul>
+    <p>You'll get the update in <b>Settings › Update</b>, or you can just run the installer again.</p>
+  </aside>
+
+  <nav class="jump" aria-label="Azure DevOps keeps up with you"><a href="#done">Done</a><a href="#focus">Focus</a><a href="#hours">Hours</a><a href="#channel">Channel</a></nav>
+
+  <section id="done">
+    <h2>Done</h2>
+    <p>Samaya already offered to close a work item after you ticked off its task, but the offer replaced the Completed toast, so the Undo vanished. It also went away after a few seconds, and it only knew one state. I missed it more often than not.</p>
+    <p>Now it sits right under <b>Completed</b> and <b>Undo</b>, in the same toast. It tells you what state the item is in and offers <b>Move to Done</b>. Click the little arrow next to it to pick any other state instead, like Resolved. The toast stays put while that list is open. If you then hit Undo, or Ctrl Z, the task reopens and the work item goes back to the state it was in.</p>
+    <p>If you never want to be asked, set <b>When a task is done</b> in Settings › Azure DevOps to <b>Automatically</b>, or to <b>Do nothing</b>. Outlook mail has the same setting, and there the offer is <b>Archive</b>.</p>
+  </section>
+
+  <section id="focus">
+    <h2>Focus</h2>
+    <p>When I start a focus session on a task whose work item is still in To Do, it moves to In Progress by itself, so the board shows what I'm actually working on. You'll see a toast saying it moved, with Undo in case you only meant to peek.</p>
+    <p>It only happens when a session starts, not when you pause and resume, and only if the item is still in To Do. If someone already moved it along, or it's finished, Samaya leaves it alone. It picks the first in-progress state for that kind of work item, so it works whether your process calls it In Progress, Active, Doing or Committed. Turn it off with <b>When focus starts</b> in Settings › Azure DevOps.</p>
+  </section>
+
+  <section id="hours">
+    <h2>Hours</h2>
+    <p>Imported tasks always came in at 30 minutes, which made my day look a lot emptier than it was. Now a task takes the work item's remaining work, or its original estimate if there's nothing left to go on, so a 2.5 hour task is planned as 2h 30m. Drop one on the calendar and it blocks that long too. Once it's in Samaya the estimate is yours, so the remaining work dropping to 0 when you finish doesn't touch it.</p>
+  </section>
+
+  <section id="channel">
+    <h2>Channel</h2>
+    <p>Everything I planned from Azure DevOps landed in the Inbox and I'd move it to my work channel by hand every time. Each source's page in Settings now has a <b>Channel</b> for the tasks you plan from it. Pick one and new tasks go straight there.</p>
+  </section>
+
+  <section class="next">
+    <h2>Get it</h2>
+    <p>Everything else that changed is in the <a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/src/branch/main/CHANGELOG.org">changelog</a>, and you can download it from <a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases/latest">samaya-releases</a>. If you missed renaming tasks in Focus, that was <a href="/news/v2-7">Samaya 2.7</a>.</p>
+  </section>
+</main>
+<nav class="toc" aria-label="Releases"><b>Releases</b><a href="/news/v2-8" aria-current="page">Samaya 2.8 · Azure DevOps keeps up with you</a><a href="/news/v2-7">Samaya 2.7 · Rename tasks in Focus, and a tidier calendar</a><a href="/news/v2-6">Samaya 2.6 · Sync, now in private testing</a><a href="/news/v2-5">Samaya 2.5 · Where the hours went</a><a href="/news/v2-4">Samaya 2.4 · Settings with pictures</a><a href="/news/v2-3">Samaya 2.3 · Keyboard first</a><a href="/news/v2-2">Samaya 2.2 · First run</a><a href="/news/v2-1">Samaya 2.1 · Rituals</a><a href="/news/v2">Samaya 2 · What's new</a></nav>
+</div>
+
+<footer class="bar">
+  <span>© Atri Hegde · Samaya v2.8.0</span>
+  <nav><a href="/docs/welcome">Docs</a><a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/releases">Releases</a><a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/src/branch/main/CHANGELOG.org">Changelog</a><a href="https://git.hegdeatri.com/hegdeatri/samaya-releases/issues">Report an issue</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>
