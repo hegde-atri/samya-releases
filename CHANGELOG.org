@@ -40,6 +40,30 @@ the way but not yet in a release.
 
 * Unreleased
 
+* 2.8.0 - 2026-12-05
+
+** New
+- *Work item status from Samaya.* Completing a task planned from an Azure
+  DevOps work item offers, right under the toast's Undo, to move the item to
+  its done state, and its arrow lists the item's other states. Undo puts the
+  item back too. Outlook conversations offer Archive the same way.
+- *Focus starts the work item.* Starting focus on a task whose Azure DevOps
+  work item is still to do moves it to its first in-progress state, with Undo.
+  Turn it off with *When focus starts* in Settings › Azure DevOps.
+- *When a task is done* in Settings › Azure DevOps and Settings › Outlook:
+  ask, do it automatically, or do nothing.
+- A *Channel* for each source in Settings, which tasks planned from it go
+  into instead of the Inbox.
+
+** Improved
+- The offer to close a work item no longer replaces the Completed toast and
+  its Undo, and it stays open while you pick a state.
+
+** Fixed
+- Tasks planned from Azure DevOps take the work item's remaining work, or its
+  original estimate, as their estimate instead of always 30 minutes, and
+  dropping one on the calendar blocks that long.
+
 * 2.7.1 - 2026-12-03
 
 ** Fixed
