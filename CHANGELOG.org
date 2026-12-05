@@ -40,6 +40,14 @@ the way but not yet in a release.
 
 * Unreleased
 
+* 2.9.0 - 2026-12-05
+
+** New
+- *Source marks.* Tasks planned from Azure DevOps, GitHub, Outlook and the
+  other sources show that source's mark on their card, beside the item's
+  number. Cards on the Week board, which used to show nothing, keep the mark
+  on its own, and hovering it names the item.
+
 * 2.8.0 - 2026-12-05
 
 ** New
