@@ -40,6 +40,13 @@ the way but not yet in a release.
 
 * Unreleased
 
+* 2.9.1 - 2026-12-06
+
+** Fixed
+- On laptops with two graphics cards, Samaya now draws with the power-saving
+  one, so it no longer keeps the discrete card awake while it sits in the
+  tray.
+
 * 2.9.0 - 2026-12-05
 
 ** New
