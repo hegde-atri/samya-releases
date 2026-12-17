@@ -47,6 +47,9 @@ the way but not yet in a release.
   Events made by earlier versions keep the notes they were made with.
 
 ** Fixed
+- Joining sync: when the two computers have different text under a plain
+  heading after the same task, both versions are now kept, with the lines
+  they share kept once. One version used to be dropped without mention.
 - Device sync: when one computer deletes a task that another computer
   changed before they synced, the task now stays on both, with the change.
   It used to depend on which computer saved its file last. Reordering
