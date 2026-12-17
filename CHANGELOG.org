@@ -47,6 +47,8 @@ the way but not yet in a release.
   Events made by earlier versions keep the notes they were made with.
 
 ** Fixed
+- Joining sync now keeps both versions of a task's notes. The earlier
+  notes used to disappear.
 - Joining sync: when the two computers have different text under a plain
   heading after the same task, both versions are now kept, with the lines
   they share kept once. One version used to be dropped without mention.
