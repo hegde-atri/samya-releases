@@ -40,6 +40,22 @@ the way but not yet in a release.
 
 * Unreleased
 
+** Fixed
+- Device sync: when one computer deletes a task that another computer
+  changed before they synced, the task now stays on both, with the change.
+  It used to depend on which computer saved its file last. Reordering
+  tasks does not count as a change, and neither do Samaya's own changes,
+  such as moving an overdue task to today, so a task you delete stays
+  deleted. Restoring a task does count.
+- Joining sync with a copy of your Org folder that has a task added before
+  a plain heading no longer leaves that heading and its notes in the file
+  twice.
+- Update every computer before using any of them. This version changes the
+  sync data format: a computer left on an older version receives nothing
+  and asks for an update, but still sends its own changes, and a task it
+  deletes is deleted everywhere. Going back to an older version means
+  signing out of sync on that computer.
+
 * 2.9.1 - 2026-12-06
 
 ** Fixed
