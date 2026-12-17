@@ -59,6 +59,14 @@ the way but not yet in a release.
 - Joining sync with a copy of your Org folder that has a task added before
   a plain heading no longer leaves that heading and its notes in the file
   twice.
+- Text Samaya adds to an Org file is written the way Emacs writes it, on
+  this computer and when a change arrives from another: a new =CLOSED:=,
+  =DEADLINE:= or =SCHEDULED:= goes first on the planning line, after its
+  indentation; tags added to a heading without any end at column 77; a file
+  that arrives has its title first and a blank line before its first
+  heading; and a line added to a file with Windows line endings ends the
+  same way. A line you laid out yourself is kept as it is, including the
+  space you left before a heading's tags.
 - Update every computer before using any of them. This version changes the
   sync data format: a computer left on an older version receives nothing
   and asks for an update, but still sends its own changes, and a task it
