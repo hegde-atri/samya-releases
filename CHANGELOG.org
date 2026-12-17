@@ -40,6 +40,12 @@ the way but not yet in a release.
 
 * Unreleased
 
+** Improved
+- Task events in Google and Outlook calendars now carry the task's title and
+  time but not its notes, so notes no longer leave your computer that way.
+  Moving or renaming a task leaves whatever is in the event's description.
+  Events made by earlier versions keep the notes they were made with.
+
 ** Fixed
 - Device sync: when one computer deletes a task that another computer
   changed before they synced, the task now stays on both, with the change.
