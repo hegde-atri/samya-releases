@@ -69,6 +69,10 @@ the way but not yet in a release.
   heading; and a line added to a file with Windows line endings ends the
   same way. A line you laid out yourself is kept as it is, including the
   space you left before a heading's tags.
+- When you rename a task or change its keyword, priority or tags, tags that
+  Emacs had lined up at column 77 are lined up there again, as Emacs does,
+  so two computers no longer end up with the same heading spaced
+  differently. Tags you placed elsewhere stay where you put them.
 - Update every computer before using any of them. This version changes the
   sync data format: a computer left on an older version receives nothing
   and asks for an update, but still sends its own changes, and a task it
