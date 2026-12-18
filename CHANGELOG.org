@@ -69,6 +69,13 @@ the way but not yet in a release.
   heading; and a line added to a file with Windows line endings ends the
   same way. A line you laid out yourself is kept as it is, including the
   space you left before a heading's tags.
+- Device sync: when a change from another computer can't be written to a
+  file safely, it is now held and sync tells you which heading to look at,
+  in the app and in =samaya account status=. When the problem is the text
+  under that heading, editing the text lets it through. The file's old text
+  used to be sent back as a new edit, undoing the other computer's change
+  everywhere. A task moved to another file while one of the two is held no
+  longer ends up in both.
 - When you rename a task or change its keyword, priority or tags, tags that
   Emacs had lined up at column 77 are lined up there again, as Emacs does,
   so two computers no longer end up with the same heading spaced
