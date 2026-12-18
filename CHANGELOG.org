@@ -41,6 +41,11 @@ the way but not yet in a release.
 * Unreleased
 
 ** Improved
+- I've made Samaya ask once to add an =:ID:= to every task in your Org
+  folder, even without an account. Samaya backs up each file before changing
+  it and offers *Undo*. If you choose *Not now*, you can read tasks
+  without IDs but cannot change them in Samaya until you choose *Add IDs*.
+  If you use org-roam, each task in its folder becomes a node.
 - Task events in Google and Outlook calendars now carry the task's title and
   time but not its notes, so notes no longer leave your computer that way.
   Moving or renaming a task leaves whatever is in the event's description.
