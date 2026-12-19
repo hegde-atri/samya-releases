@@ -52,6 +52,9 @@ the way but not yet in a release.
   Events made by earlier versions keep the notes they were made with.
 
 ** Fixed
+- *Put back* now brings back every task, including ones that stayed because
+  your other computer had changed them. Those used to disappear from both
+  computers.
 - Joining sync now keeps both versions of a task's notes. The earlier
   notes used to disappear.
 - Joining sync: when the two computers have different text under a plain
