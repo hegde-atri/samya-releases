@@ -41,6 +41,7 @@ the way but not yet in a release.
 * Unreleased
 
 ** Improved
+- I made the version output identify the sync protocol and made server subcommand help work without exposing secrets.
 - I've made Samaya ask once to add an =:ID:= to every task in your Org
   folder, even without an account. Samaya backs up each file before changing
   it and offers *Undo*. If you choose *Not now*, you can read tasks
