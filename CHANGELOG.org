@@ -53,6 +53,9 @@ the way but not yet in a release.
   Events made by earlier versions keep the notes they were made with.
 
 ** Fixed
+- I fixed marking a task done when it sits at the very end of a file with no
+  final newline. Its new =:LOGBOOK:= drawer used to start on the same line as
+  the drawer above it, which broke both drawers.
 - When both computers edit the text under a plain heading, they now keep
   one heading with both edits; one used to appear twice.
 - *Put back* now brings back every task, including ones that stayed because
