@@ -53,6 +53,20 @@ the way but not yet in a release.
   Events made by earlier versions keep the notes they were made with.
 
 ** Fixed
+- I fixed tasks losing their date and their =:ID:= when the date was written
+  as =<2026-12-22 Tue 9:00>=, =<… 9:00-10:30>=, =<… .+1d/2d>=, with a weekday such
+  as =mar.=, or in another way that Org reads and Samaya did not. Samaya then
+  added a second property drawer above the date. It now reads these as Org
+  does. Where it can't make out the lines under a heading, it leaves the task
+  alone and names the line when you try to change it, and sync names a heading
+  it has to leave out. Update all your computers together: one on an older
+  version can't write such a date, and holds changes to that file until it is
+  updated. To find headings that already
+  have two drawers, see "Headings an earlier version cut off" in
+  =docs/org-files.org=.
+- Moving many overdue tasks to today is much faster.
+- One overdue task that can't be moved to today no longer stops Samaya from
+  opening the folder.
 - I fixed notes with a line starting =* =, which became a heading of its own
   and left the task. Such lines are now a list in the notes. Notes that Org
   would read as something else, such as a drawer or logged time, are refused
