@@ -58,7 +58,9 @@ the way but not yet in a release.
   same goes for logged focus. An event now goes at once only when its task is in
   the Trash or has no time any more.
 - I fixed a task's event staying deleted in Google Calendar after you restored
-  the task.
+  the task. A task that had an event also gets one again when you put its heading
+  back by hand, if its time is still to come and time blocks still go to that
+  calendar.
 - I fixed disconnecting a calendar account. The events of your last account now
   leave Samaya, a sync that was running can't bring the account's sign-in back,
   and task events that were still waiting no longer fail on every sync.
