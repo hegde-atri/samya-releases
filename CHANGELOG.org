@@ -76,6 +76,33 @@ the way but not yet in a release.
   updated. To find headings that already
   have two drawers, see "Headings an earlier version cut off" in
   =docs/org-files.org=.
+- I fixed a save from Emacs being lost when it came in the instant Samaya was
+  writing or removing the same file. Samaya now sees it and starts over from
+  what you saved. If the file changes again in that same instant, or Samaya is
+  killed in it, the other version is kept beside the file as
+  =work.org.kept-1=. Samaya names it until you delete it. Update Samaya on
+  every computer, and every copy of it you run on one: an older one can still
+  write over such a save, and give a task it finds in two files a new =:ID:=.
+- Device sync no longer takes tasks for deleted when it reads a file while
+  Emacs is halfway through saving it. While any file is being saved, a task
+  missing from another one is not deleted anywhere, since it may be on its way.
+- Device sync no longer skips a save that comes in the instant it reads or
+  writes the same file.
+- Device sync no longer stops for every file when one can't be written and a
+  new task in it needs an =:ID:=. It names that file, leaves it as it is and
+  syncs the others.
+- When you refile a task in Emacs and save only one of the two buffers, the task
+  is no longer deleted on your other computers and no longer gets a new =:ID:=.
+  Sync waits with deletions until the other buffer is saved and says which file
+  it waits for. A lock that a crashed Emacs left behind holds nothing up.
+- An unsaved buffer in Emacs no longer shows in the sync status as a file that
+  couldn't be read.
+- With two Samayas open on one folder, a task moved to another channel no
+  longer gets a new =:ID:= now and then.
+- A task you refile in Emacs while sync is writing the file it goes to no longer
+  goes on showing in its old channel as well.
+- Undoing a deletion puts the task back in its channel also while Emacs is saving
+  that channel's file. It used to go to the Inbox now and then.
 - Moving many overdue tasks to today is much faster.
 - One overdue task that can't be moved to today no longer stops Samaya from
   opening the folder.
