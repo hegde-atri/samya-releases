@@ -53,6 +53,11 @@ the way but not yet in a release.
   Events made by earlier versions keep the notes they were made with.
 
 ** Fixed
+- I fixed notes with a line starting =* =, which became a heading of its own
+  and left the task. Such lines are now a list in the notes. Notes that Org
+  would read as something else, such as a drawer or logged time, are refused
+  with a message naming the line.
+- A task's first =:LOGBOOK:= now goes above its notes, where Emacs puts it.
 - I fixed marking a task done when it sits at the very end of a file with no
   final newline. Its new =:LOGBOOK:= drawer used to start on the same line as
   the drawer above it, which broke both drawers.
