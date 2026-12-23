@@ -91,6 +91,12 @@ the way but not yet in a release.
 - Device sync no longer stops for every file when one can't be written and a
   new task in it needs an =:ID:=. It names that file, leaves it as it is and
   syncs the others.
+- Device sync no longer loses a line of your notes when Samaya is stopped in the
+  middle of writing notes from another computer, as in a crash, and you go on
+  typing in them before the next sync. A change you take back by hand just then
+  stays taken back.
+- Notes that were merged just before such a stop now reach your other computers
+  also when you had to sign in again since.
 - When you refile a task in Emacs and save only one of the two buffers, the task
   is no longer deleted on your other computers and no longer gets a new =:ID:=.
   Sync waits with deletions until the other buffer is saved and says which file
