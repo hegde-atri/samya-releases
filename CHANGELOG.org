@@ -104,9 +104,19 @@ the way but not yet in a release.
   longer there twice.
 - Notes that were merged just before such a stop now reach your other computers
   also when you had to sign in again since.
+- A task you delete on one computer is kept if another computer added a line to its
+  notes that the first one had received and not shown you yet. It comes back with
+  that line. Before, the line was deleted with the task.
 - When Samaya is stopped while it moves a task to another file, and you then have
   one of the two files open in Emacs with unsaved changes, the subtasks are no
   longer deleted.
+- If you put a task back by hand that was in no file after such a stop, it no longer
+  ends up in two files. The sync status names a task that is in no file for now.
+- Emptying the trash after its days no longer deletes a task you just refiled under a
+  trashed one, while its old file has unsaved changes in Emacs.
+- Opening Samaya with many tasks in the trash whose days are over is much faster. If
+  two of them had the same =:ID:=, another task could be deleted with them; it no
+  longer is.
 - When you refile a task in Emacs and another computer deletes or moves what it now
   stands under, or deletes the file, before you save the old file, the task is no
   longer deleted with it.
