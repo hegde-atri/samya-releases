@@ -116,9 +116,16 @@ the way but not yet in a release.
 - If you put a task back by hand that was in no file after such a stop, it no longer
   ends up in two files. The sync status names a task that is in no file for now.
 - Deleting a task from the trash for good no longer deletes attached files that another
-  task with the same =:ID:= still has.
+  heading with the same =:ID:= still has, in any Org file of your folder and its
+  subfolders. If one of them can't be read, *Delete forever* says which.
 - Tasks side by side in a file without a heading at the first level are no longer shown
   as subtasks of the first of them. Nothing in your files changes.
+- *New recovery code* shows the new words before it replaces the old ones. If the
+  connection broke off at the wrong moment, the old ones stopped working and you never
+  saw the new ones.
+- Undoing a deletion or *Make it a subtask* puts the task back exactly where it was. It
+  used to take the tasks after it along as subtasks in files with headings below the
+  first level, and so did taking a subtask out.
 - Emptying the trash after its days no longer deletes a task you just refiled under a
   trashed one, while its old file has unsaved changes in Emacs.
 - Opening Samaya with many tasks in the trash whose days are over is much faster. If
