@@ -56,6 +56,9 @@ the way but not yet in a release.
   Events made by earlier versions keep the notes they were made with.
 
 ** Fixed
+- Deleting or moving the first task of a file now reaches your other computers also when
+  a heading without a task follows it and the file has other levels there. It used to be
+  held on every sync. One that is held now goes through by itself after the update.
 - Replying to an invitation in a Google calendar no longer takes back an answer
   another guest gives at the same moment.
 - An answer from a calendar service that sends Samaya elsewhere, as a network's
@@ -117,7 +120,8 @@ the way but not yet in a release.
   ends up in two files. The sync status names a task that is in no file for now.
 - Deleting a task from the trash for good no longer deletes attached files that another
   heading with the same =:ID:= still has, in any Org file of your folder and its
-  subfolders. If one of them can't be read, *Delete forever* says which.
+  subfolders. If one of them can't be read, *Delete forever* says which, and the new
+  app names it at its foot while the trash waits for it.
 - Tasks side by side in a file without a heading at the first level are no longer shown
   as subtasks of the first of them. Nothing in your files changes.
 - *New recovery code* shows the new words before it replaces the old ones. If the
