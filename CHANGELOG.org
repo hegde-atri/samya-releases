@@ -41,6 +41,9 @@ the way but not yet in a release.
 * Unreleased
 
 ** Improved
+- Changing the sync password asks for the old one, once the server has its update.
+  If you have forgotten it, the recovery code sets a new one: sign out first, then sign
+  in with the code. After ten tries in a minute, wait a minute.
 - I made the version output identify the sync protocol and made server subcommand help work without exposing secrets.
 - I've made Samaya ask once to add an =:ID:= to every task in your Org
   folder, even without an account. Samaya backs up each file before changing
@@ -112,6 +115,10 @@ the way but not yet in a release.
   longer deleted.
 - If you put a task back by hand that was in no file after such a stop, it no longer
   ends up in two files. The sync status names a task that is in no file for now.
+- Deleting a task from the trash for good no longer deletes attached files that another
+  task with the same =:ID:= still has.
+- Tasks side by side in a file without a heading at the first level are no longer shown
+  as subtasks of the first of them. Nothing in your files changes.
 - Emptying the trash after its days no longer deletes a task you just refiled under a
   trashed one, while its old file has unsaved changes in Emacs.
 - Opening Samaya with many tasks in the trash whose days are over is much faster. If
