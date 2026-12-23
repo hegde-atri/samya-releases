@@ -53,6 +53,12 @@ the way but not yet in a release.
   Events made by earlier versions keep the notes they were made with.
 
 ** Fixed
+- Replying to an invitation in a Google calendar no longer takes back an answer
+  another guest gives at the same moment.
+- An answer from a calendar service that sends Samaya elsewhere, as a network's
+  sign-in page does, no longer counts as a change that was made.
+- When a calendar service refuses a single change, Samaya no longer asks you to
+  sign in to the account again.
 - I fixed task events disappearing from your calendar when a sync ran while your
   editor was saving the file, or while a task was in two files for a moment. The
   same goes for logged focus. An event now goes at once only when its task is in
