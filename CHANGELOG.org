@@ -98,10 +98,22 @@ the way but not yet in a release.
   longer there twice.
 - Notes that were merged just before such a stop now reach your other computers
   also when you had to sign in again since.
+- When Samaya is stopped while it moves a task to another file, and you then have
+  one of the two files open in Emacs with unsaved changes, the subtasks are no
+  longer deleted.
+- When you refile a task in Emacs and another computer deletes or moves what it now
+  stands under, or deletes the file, before you save the old file, the task is no
+  longer deleted with it.
+- When you copy an Org file inside your folder, as with =cp work.org work2.org=,
+  the original no longer disappears from your other computers. The copy is a file
+  of its own there, and each task in it gets a new =:ID:=.
+- When you copy a task with its =:ID:= into another file, the original no longer
+  disappears from your other computers, with the copy in its place. The original
+  keeps the ID, and the copy gets a new one.
 - When you refile a task in Emacs and save only one of the two buffers, the task
   is no longer deleted on your other computers and no longer gets a new =:ID:=.
-  Sync waits with deletions until the other buffer is saved and says which file
-  it waits for. A lock that a crashed Emacs left behind holds nothing up.
+  It stays where it was for them until you save the other buffer. Sync waits
+  with deletions for that too, and says which file it waits for. A lock that a crashed Emacs left behind holds nothing up.
 - An unsaved buffer in Emacs no longer shows in the sync status as a file that
   couldn't be read.
 - With two Samayas open on one folder, a task moved to another channel no
