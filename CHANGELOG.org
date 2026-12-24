@@ -62,6 +62,11 @@ the way but not yet in a release.
 - When your Org folder is on a disk that is not mounted, fetching calendars no longer
   makes the folder anew with only =calendar.org= in it. It says that the folder is not
   there.
+- East of Greenwich, meetings in the first hours of the oldest day in =calendar.org= no
+  longer go missing, and notes under them no longer move to the archive early. This was
+  for Google and Outlook alike.
+- The sync database is now readable by you alone. On a computer with other users
+  they could read it, where your folders let them; it is put right at the next sync.
 - Deleting or moving the first task of a file now reaches your other computers also when
   a heading without a task follows it and the file has other levels there. It used to be
   held on every sync. One that is held now goes through by itself after the update.
