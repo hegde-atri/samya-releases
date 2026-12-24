@@ -59,6 +59,8 @@ the way but not yet in a release.
 - Deleting or moving the first task of a file now reaches your other computers also when
   a heading without a task follows it and the file has other levels there. It used to be
   held on every sync. One that is held now goes through by itself after the update.
+- When the sync server does not answer a request to delete the synced data, Samaya now
+  says that the data may be deleted already, instead of that it failed.
 - Replying to an invitation in a Google calendar no longer takes back an answer
   another guest gives at the same moment.
 - An answer from a calendar service that sends Samaya elsewhere, as a network's
@@ -118,6 +120,19 @@ the way but not yet in a release.
   longer deleted.
 - If you put a task back by hand that was in no file after such a stop, it no longer
   ends up in two files. The sync status names a task that is in no file for now.
+- A task you refile to a file Samaya can't read, such as one that is not UTF-8 text,
+  is no longer deleted on your other computers. The sync status names the file.
+- A task you delete in the instant sync writes another computer's change to it stays
+  deleted, if you had that change in front of you.
+- A subtask you delete while you refile the task above it, with another file unsaved in
+  Emacs, is now deleted on your other computers too.
+- When you put another Org file in the place of one and change a task in it before the
+  next sync, Samaya now asks about the tasks of the old file. Before, your other
+  computers kept them and changes to them were held here.
+- *Put back*, when another file took the place of one, no longer brings the same
+  question back after each sync. The file then has the tasks of both.
+- A task you move out of a file that took another's place, or that two computers made,
+  no longer goes back when that file is edited on another computer meanwhile.
 - Deleting a task from the trash for good no longer deletes attached files that another
   heading with the same =:ID:= still has, in any Org file of your folder and its
   subfolders. If one of them can't be read, *Delete forever* says which, and the new
