@@ -59,6 +59,12 @@ the way but not yet in a release.
   than 200 characters, which could also stop the search until the next start.
 
 ** Fixed
+- What an invitation says is never taken for something Samaya wrote itself. A line such
+  as =:ARCHIVE_KEY:= in it could keep a meeting out of =calendar.org=.
+- A note you save in =calendar.org= at the very moment Samaya updates that file is no
+  longer lost, and neither is one in =archive/calendar.org=. While you have unsaved
+  changes to the file in Emacs, Samaya leaves it alone and updates it after you save.
+  When that takes more than half an hour, it says that =calendar.org= waits for Emacs.
 - When your Org folder is on a disk that is not mounted, fetching calendars no longer
   makes the folder anew with only =calendar.org= in it. It says that the folder is not
   there.
