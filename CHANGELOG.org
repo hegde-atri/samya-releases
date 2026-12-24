@@ -61,6 +61,8 @@ the way but not yet in a release.
   held on every sync. One that is held now goes through by itself after the update.
 - When the sync server does not answer a request to delete the synced data, Samaya now
   says that the data may be deleted already, instead of that it failed.
+- A task can no longer end up twice in one file on a computer where Samaya was stopped
+  while it wrote a file that had been given two IDs elsewhere.
 - Replying to an invitation in a Google calendar no longer takes back an answer
   another guest gives at the same moment.
 - An answer from a calendar service that sends Samaya elsewhere, as a network's
