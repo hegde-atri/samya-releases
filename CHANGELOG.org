@@ -54,8 +54,14 @@ the way but not yet in a release.
   time but not its notes, so notes no longer leave your computer that way.
   Moving or renaming a task leaves whatever is in the event's description.
   Events made by earlier versions keep the notes they were made with.
+- A link in an event's location, such as one to a meeting, is no longer sent to the place
+  search, whether you paste it whole or without its =https://=. Neither is a text of more
+  than 200 characters, which could also stop the search until the next start.
 
 ** Fixed
+- When your Org folder is on a disk that is not mounted, fetching calendars no longer
+  makes the folder anew with only =calendar.org= in it. It says that the folder is not
+  there.
 - Deleting or moving the first task of a file now reaches your other computers also when
   a heading without a task follows it and the file has other levels there. It used to be
   held on every sync. One that is held now goes through by itself after the update.
