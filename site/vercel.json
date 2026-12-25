@@ -2,8 +2,24 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/docs", "destination": "/docs/welcome" },
-    { "source": "/privacy", "destination": "/docs/privacy" },
-    { "source": "/terms", "destination": "/docs/terms" }
+    { "source": "/news/v2", "destination": "https://samaya.featurebase.app/changelog/samaya-20-a-new-design", "permanent": true },
+    { "source": "/news/v2-1", "destination": "https://samaya.featurebase.app/changelog/samaya-21-rituals", "permanent": true },
+    { "source": "/news/v2-2", "destination": "https://samaya.featurebase.app/changelog/samaya-22-a-first-run-for-new-users", "permanent": true },
+    { "source": "/news/v2-3", "destination": "https://samaya.featurebase.app/changelog/samaya-23-more-from-the-keyboard", "permanent": true },
+    { "source": "/news/v2-4", "destination": "https://samaya.featurebase.app/changelog/samaya-24-calendar-settings-as-pictures", "permanent": true },
+    { "source": "/news/v2-5", "destination": "https://samaya.featurebase.app/changelog/samaya-25-see-where-your-time-went", "permanent": true },
+    { "source": "/news/v2-6", "destination": "https://samaya.featurebase.app/changelog/samaya-26-device-sync-in-private-testing", "permanent": true },
+    { "source": "/news/v2-7", "destination": "https://samaya.featurebase.app/changelog/samaya-27-rename-from-focus-tidier-calendars", "permanent": true },
+    { "source": "/news/v2-8", "destination": "https://samaya.featurebase.app/changelog/samaya-28-update-work-items-from-your-plan", "permanent": true },
+    { "source": "/news/v2-9", "destination": "https://samaya.featurebase.app/changelog/samaya-29-see-where-a-task-came-from", "permanent": true },
+    { "source": "/news/:path*", "destination": "https://samaya.featurebase.app/changelog", "permanent": true },
+    { "source": "/docs/privacy", "destination": "https://samaya.day/privacy", "permanent": true },
+    { "source": "/docs/terms", "destination": "https://samaya.day/terms", "permanent": true },
+    { "source": "/privacy", "destination": "https://samaya.day/privacy", "permanent": true },
+    { "source": "/terms", "destination": "https://samaya.day/terms", "permanent": true },
+    { "source": "/docs", "destination": "https://samaya.day/docs/welcome", "permanent": true },
+    { "source": "/docs/:page*", "destination": "https://samaya.day/docs/:page*", "permanent": true },
+    { "source": "/", "destination": "https://samaya.day/", "permanent": true },
+    { "source": "/:path*", "destination": "https://samaya.day/", "permanent": true }
   ]
 }
